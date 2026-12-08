@@ -15,6 +15,12 @@ The world is fully fictional and internally consistent, with deliberate traps: s
 
 Example instance (the one used on the day): [santaops-services](https://github.com/StanislawNagorski/santaops-services), [santaops-gitops](https://github.com/StanislawNagorski/santaops-gitops), [SleighTrack](https://github.com/users/StanislawNagorski/projects/1), [SnowSpace](https://santaops.wecodemobile.com).
 
+## Two ways to run it
+
+**(a) Use our public instance as the sources.** Point the teams at [santaops-services](https://github.com/StanislawNagorski/santaops-services), [santaops-gitops](https://github.com/StanislawNagorski/santaops-gitops), [SnowSpace](https://santaops.wecodemobile.com) and the [SleighTrack board](https://github.com/users/StanislawNagorski/projects/1). Nothing to set up, but only the 15 fixed questions work (Q-01 to Q-09, Q-11 to Q-15, Q-21): you cannot run update T1, because only the owner can write to these sources. Skip the update part of the agenda and end the quiz after question 15.
+
+**(b) Copy the exercise to your own account and run the full event, update T1 included.** Mirror the two repos to your account (`git clone --mirror` then `git push --mirror`), recreate the tracker issues and the board from ours, and host a copy of the SnowSpace pages. Then put your addresses in `update-T1/targets.json` (from `targets.example.json`) and rehearse the update as described in [update-T1/README.md](update-T1/README.md). A coding agent can do most of this for you: give it this repository and [update-T1/AGENTS.md](update-T1/AGENTS.md). The update script publishes the site with Cloudflare Workers (`wrangler`); for another host, adapt the site step.
+
 Participants never see this repository. Do not link it from the participant sources (`update-T1/leak_scan.py` checks that).
 
 ## What is in this repository
@@ -40,4 +46,8 @@ The brief describes how the material was built (a generator, validation scripts,
 
 - Owner, repo URLs and site: `update-T1/targets.example.json`, the slides (`presentation/src/slides.html`) and the evidence URLs in the question bank.
 - Dates: the update commits carry fixed dates and a "not before" time (`update-T1/package/package.json`); change them for another event day.
-- Requirements: Python 3.14, git, `gh` (logged in), `wrangler` (logged in with OAuth) for the site.
+- Requirements: Python 3.14, git, `gh` (logged in). For a site on Cloudflare Workers (like ours) also `wrangler` (logged in with OAuth).
+
+## License
+
+Code and scripts (every `*.py`, `*.js` and `*.css` file) are under the [MIT License](LICENSE). Everything else (slides, scenario, questions and answer key, update package, site pages, tracker issues, documentation) is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [LICENSE-CONTENT](LICENSE-CONTENT).

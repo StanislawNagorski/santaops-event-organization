@@ -1,0 +1,17 @@
+Licensing of this repository
+
+Two licenses apply, depending on the kind of file:
+
+1. Code and scripts: MIT, see LICENSE.
+   Program source files and the files that build, run or test them: every *.py, *.js and *.css file
+   (update-T1/, setup/, tools/, tests/, presentation/src/, setup/snowspace/src/, setup/sleightrack/).
+
+2. Everything else: Creative Commons Attribution 4.0 International (CC BY 4.0).
+   The presentation (HTML slides and their texts), the scenario, the questions and answer key, the update
+   package, the site pages, the tracker issues and all other documentation and data.
+   Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Attribution for CC BY 4.0: "SantaOps, by the SantaOps authors, CC BY 4.0".
+
+Copyright (c) 2026 The SantaOps authors.
+All people, places, companies and events in this material are fictional.
