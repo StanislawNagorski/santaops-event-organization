@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Składa index.html z src/ (fonty woff2 OFL w base64). Treść: slajdy-fabula.md, dosłownie (cudzysłowy typograficzne)."""
+"""Builds index.html from src/ (OFL woff2 fonts in base64). Speaker notes: slajdy-fabula.md, verbatim (typographic quotes)."""
 import base64, pathlib, re, sys, html
 H = pathlib.Path(__file__).parent; S = pathlib.Path(sys.argv[1]); fa = S/'fonts'
 F = [('Grenze Gotisch',700,'normal','grenze-gotisch'),('Grenze',400,'normal','grenze'),('Grenze',400,'italic','grenze'),('Grenze',500,'normal','grenze'),('Grenze',600,'normal','grenze'),('Grenze',700,'normal','grenze'),('Courier Prime',400,'normal','courier-prime'),('Courier Prime',700,'normal','courier-prime'),('Kalam',700,'normal','kalam'),('Special Gothic Condensed One',400,'normal','special-gothic-condensed-one')]
