@@ -1,0 +1,10 @@
+service: nice-score
+version: 2.1.1
+source:
+  repo: santaops-services
+  tag: nice-score-v2.1.1
+  commit: {services_commit}
+config:
+  nice_score:
+    engine: v2
+    nice_threshold: 3

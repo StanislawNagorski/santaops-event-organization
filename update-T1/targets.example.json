@@ -1,0 +1,9 @@
+{
+ "rehearsal": false,
+ "services": "https://github.com/StanislawNagorski/santaops-services.git",
+ "gitops": "https://github.com/StanislawNagorski/santaops-gitops.git",
+ "tracker": {"kind": "gh", "repo": "StanislawNagorski/santaops-services"},
+ "site": {"kind": "cloudflare", "url": "https://santaops.wecodemobile.com"},
+ "sources": "../sources",
+ "snapshots": "snapshots"
+}

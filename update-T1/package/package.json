@@ -1,0 +1,15 @@
+{
+ "release": "ER-2026-12-1",
+ "services": {
+  "base_tag": "nice-score-v2.1.0", "branch": "release/2.1", "tag": "nice-score-v2.1.1", "version": "2.1.1",
+  "author": "Ingrid Auster <ingrid@santaops.invalid>", "date": "2026-12-08T14:12:00+01:00",
+  "message": "nice-score 2.1.1: patch release (CHG-2026-1208)", "tag_message": "nice-score 2.1.1"
+ },
+ "gitops": {
+  "tag": "rel-2026-12-08", "author": "Ingrid Auster <ingrid@santaops.invalid>", "date": "2026-12-08T14:12:00+01:00",
+  "message": "prod: nice-score 2.1.1, nice_threshold=3", "tag_message": "Release 2026-12-08"
+ },
+ "tracker": {"business_id": "REL-2026-12", "status": "In Elf Test", "incident": "INC-2026-051", "incident_status": "Mitigated"},
+ "site": {"slug": "er-2026-12-1"},
+ "not_before": "2026-12-08T14:12:00+01:00"
+}

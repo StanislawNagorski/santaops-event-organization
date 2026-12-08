@@ -1,0 +1,9 @@
+# local, never committed
+sources/
+update-T1/targets.json
+update-T1/snapshots/
+update-T1/*.log
+update-T1/rehearsal-result.txt
+update-T1/release.pid
+.DS_Store
+__pycache__/
